@@ -1,18 +1,37 @@
-# flutter_application_1
+# Şikayet Projesi Flutter
 
-A new Flutter project.
+Bu proje Flutter kullanılarak geliştirilmiş bir şikayet uygulamasıdır.
+Kullanıcılar uygulama üzerinden şikayet oluşturabilir, görüntüleyebilir ve yönetebilir.
 
-## Getting Started
+## Özellikler
 
-This project is a starting point for a Flutter application.
+* Flutter tabanlı mobil uygulama
+* Kullanıcı dostu arayüz
+* Şikayet ekleme sistemi
+* Listeleme ve görüntüleme ekranları
+* Modern tasarım yapısı
 
-A few resources to get you started if this is your first Flutter project:
+## Kullanılan Teknolojiler
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+* Flutter
+* Dart
+* Material Design
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
-# flutter-proje
+## Kurulum
+
+Projeyi çalıştırmak için:
+
+```bash
+git clone https://github.com/akifberk/-ikayet-projesi-flutter.git
+cd -ikayet-projesi-flutter
+flutter pub get
+flutter run
+```
+
+## Geliştirici
+
+Akif Berk
+
+## Lisans
+
+Bu proje eğitim ve geliştirme amaçlı hazırlanmıştır.
